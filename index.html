@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172823">
+  <title>하늘탑 · Skyward Tower</title>
+  <meta name="description" content="벽돌 두 개와 판재 한 장으로 발밑에 계단을 지으세요. 혼자 또는 최대 6명이 함께 탑을 쌓는 3D 건설 어드벤처.">
+  <link rel="canonical" href="https://lepurecafe.github.io/skyward-tower-site/">
+  <link rel="alternate" hreflang="ko" href="https://lepurecafe.github.io/skyward-tower-site/">
+  <link rel="alternate" hreflang="en" href="https://lepurecafe.github.io/skyward-tower-site/en/">
+  <link rel="alternate" hreflang="x-default" href="https://lepurecafe.github.io/skyward-tower-site/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Skyward Tower">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="하늘탑 · Skyward Tower">
+  <meta property="og:description" content="벽돌 두 개와 판재 한 장으로 발밑에 계단을 지으세요. 혼자 또는 최대 6명이 함께 탑을 쌓는 3D 건설 어드벤처.">
+  <meta property="og:url" content="https://lepurecafe.github.io/skyward-tower-site/">
+  <meta property="og:image" content="https://lepurecafe.github.io/skyward-tower-site/assets/social.jpg">
+  <meta property="og:image:alt" content="구름 아래로 솟은 나선형 계단과 하늘탑 로고">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="./assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="./" aria-label="하늘탑"><span lang="en">Skyward Tower</span><span lang="ko">하늘탑</span></a>
+      <nav aria-label="페이지 메뉴">
+        <a class="section-link" href="#gameplay">플레이</a>
+        <a class="section-link" href="#world">대지</a>
+        <a class="section-link" href="#crew">건축가</a>
+        <a class="locale" href="./en/" hreflang="en" lang="en" aria-label="English page">English</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="./assets/tower.jpg" width="1280" height="720" alt="" fetchpriority="high">
+      <div class="wrap hero-inner">
+        <h1 id="hero-title">발밑의 계단을<br>직접 지으세요.</h1>
+        <p>벽돌과 판재를 나르고, 만든 계단을 딛고 올라가세요. 혼자 또는 최대 여섯 명이 함께 짓는 3D 건설 어드벤처.</p>
+        <div class="hero-actions">
+          <a class="button primary" data-watch href="#gameplay"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>플레이 영상 보기</a>
+          <a class="button secondary" href="#world">대지 둘러보기</a>
+        </div>
+      </div>
+    </section>
+    <ul class="facts wrap" aria-label="게임 정보">
+      <li>1–6인 플레이</li>
+      <li>8개의 대지</li>
+      <li>6명의 건축가</li>
+    </ul>
+    <section id="gameplay" class="gameplay section" aria-labelledby="gameplay-title">
+      <div class="wrap gameplay-grid">
+        <div class="gameplay-copy">
+          <h2 id="gameplay-title">벽돌 두 개.<br>판재 한 장.</h2>
+          <ol class="steps">
+          <li><strong>자재를 나릅니다.</strong><span>손으로 들거나 수레와 두레박을 써서 자재를 올립니다.</span></li>
+          <li><strong>한 단을 놓습니다.</strong><span>벽돌 위에 판재를 맞추고, 두 번째 벽돌로 고정합니다.</span></li>
+          <li><strong>지은 길을 오릅니다.</strong><span>방금 놓은 발판을 딛고 나선 계단을 이어갑니다.</span></li>
+          </ol>
+          <p class="coop">협동에서는 지상에서 두레박을 채우는 동안, 정상의 동료가 다음 단을 놓습니다.</p>
+        </div>
+        <figure class="gameplay-film">
+          <div class="film-frame">
+            <video id="gameplay-video" controls playsinline preload="none" poster="./assets/workyard.jpg"
+              width="1280" height="720" aria-label="플레이 영상 보기">
+              <source src="./assets/gameplay.mp4" type="video/mp4">
+              <track kind="captions" srclang="ko" label="한국어" src="./assets/gameplay-ko.vtt">
+              <a href="./assets/gameplay.mp4">플레이 영상 보기</a>
+            </video>
+            <button class="film-play" type="button" data-play aria-label="플레이 영상 보기" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg></button>
+          </div>
+          <figcaption>Unity 인게임 영상 · 25초</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="world" class="world section" aria-labelledby="world-title">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2 id="world-title">등대에서 구름 너머로.</h2>
+          <p>탑 꼭대기의 하늘문을 열어 다음 대지로 건너갑니다. 올라갈수록 작업장과 풍경이 발밑에 펼쳐집니다.</p>
+        </div>
+        <div class="land-grid">
+        <figure class="land">
+          <a class="land-image" data-gallery href="./assets/lighthouse-harbor.jpg" data-caption="등대 선착장" aria-label="등대 선착장 게임 화면 크게 보기">
+            <img src="./assets/lighthouse-harbor.jpg" alt="등대 선착장" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="expand"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M11 4h5v5m0-5-6 6M9 16H4v-5m0 5 6-6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+          <figcaption><h3>등대 선착장</h3><p>등대 아래 작업장에서 첫 자재를 들어 올립니다.</p></figcaption>
+        </figure>
+        <figure class="land">
+          <a class="land-image" data-gallery href="./assets/red-canyon.jpg" data-caption="붉은 협곡" aria-label="붉은 협곡 게임 화면 크게 보기">
+            <img src="./assets/red-canyon.jpg" alt="붉은 협곡" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="expand"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M11 4h5v5m0-5-6 6M9 16H4v-5m0 5 6-6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+          <figcaption><h3>붉은 협곡</h3><p>층층이 겹친 붉은 절벽 사이로 탑을 올립니다.</p></figcaption>
+        </figure>
+        <figure class="land">
+          <a class="land-image" data-gallery href="./assets/glacier-valley.jpg" data-caption="빙하 골짜기" aria-label="빙하 골짜기 게임 화면 크게 보기">
+            <img src="./assets/glacier-valley.jpg" alt="빙하 골짜기" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="expand"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M11 4h5v5m0-5-6 6M9 16H4v-5m0 5 6-6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+          <figcaption><h3>빙하 골짜기</h3><p>얼음 벽과 능선을 내려다보는 높이까지 오릅니다.</p></figcaption>
+        </figure>
+        </div>
+      </div>
+    </section>
+    <section id="crew" class="crew section" aria-labelledby="crew-title">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2 id="crew-title">탑을 짓는 여섯 사람.</h2>
+          <p>각자의 도구로 같은 탑을 쌓습니다.</p>
+        </div>
+        <ul class="crew-grid">
+        <li class="craftsperson">
+          <img src="./assets/maryam.png" alt="" width="320" height="450" loading="lazy" decoding="async">
+          <h3>마리암</h3><p class="role">석공</p><p class="specialty">여러 자재를 한 번에 놓아 계단을 빠르게 잇습니다.</p>
+        </li>
+        <li class="craftsperson">
+          <img src="./assets/rafi.png" alt="" width="320" height="450" loading="lazy" decoding="async">
+          <h3>라피</h3><p class="role">연 수선공</p><p class="specialty">높이 뛰고, 탑과 작업장 사이에 작업줄을 놓습니다.</p>
+        </li>
+        <li class="craftsperson">
+          <img src="./assets/nadir.png" alt="" width="320" height="450" loading="lazy" decoding="async">
+          <h3>나디르</h3><p class="role">측량공</p><p class="specialty">곡선 계단에 수레가 지나갈 레일을 놓습니다.</p>
+        </li>
+        <li class="craftsperson">
+          <img src="./assets/layla.png" alt="" width="320" height="450" loading="lazy" decoding="async">
+          <h3>라일라</h3><p class="role">윈치 정비공</p><p class="specialty">두레박을 빠르게 올리고 보조 크레인을 세웁니다.</p>
+        </li>
+        <li class="craftsperson">
+          <img src="./assets/jafar.png" alt="" width="320" height="450" loading="lazy" decoding="async">
+          <h3>자파르</h3><p class="role">판재 목수</p><p class="specialty">더 많은 자재를 들고, 탑 위에 자재 슬라이드를 놓습니다.</p>
+        </li>
+        <li class="craftsperson">
+          <img src="./assets/aram.png" alt="" width="320" height="450" loading="lazy" decoding="async">
+          <h3>아람</h3><p class="role">성직자</p><p class="specialty">동료를 모아 기도하고 작업에 축복을 내립니다.</p>
+        </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer wrap">
+    <div><strong>하늘탑</strong>
+      <p>개발 중 · macOS 플레이테스트</p></div>
+    <a href="#main">맨 위로 ↑</a>
+  </footer>
+  <dialog class="gallery" aria-labelledby="gallery-caption">
+    <div class="gallery-inner">
+      <form method="dialog">
+        <button class="close" aria-label="이미지 닫기">×</button>
+      </form>
+      <img alt="" width="1280" height="720">
+      <p id="gallery-caption"></p>
+    </div>
+  </dialog>
+</body>
+</html>

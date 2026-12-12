@@ -30,9 +30,9 @@
       <a class="wordmark" href="./" aria-label="Skyward Tower"><span lang="en">Skyward Tower</span><span lang="ko">하늘탑</span></a>
       <nav aria-label="Page navigation">
         <a class="section-link" href="#gameplay">Gameplay</a>
-        <a class="section-link" href="#trailer">Trailer</a>
         <a class="section-link" href="#world">The world</a>
         <a class="section-link" href="#crew">The crew</a>
+        <a href="#trailer">Trailer</a>
         <a class="locale" href="../" hreflang="ko" lang="ko" aria-label="한국어 페이지">한국어</a>
       </nav>
     </div>
@@ -76,28 +76,6 @@
             <button class="film-play" type="button" data-play aria-label="Watch the intro" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg></button>
           </div>
           <figcaption>Lift Your Eyes · A Unity cinematic · 40 seconds</figcaption>
-        </figure>
-      </div>
-    </section>
-    <section id="trailer" class="trailer section" aria-labelledby="trailer-title">
-      <div class="wrap">
-        <div class="section-intro">
-          <p class="trailer-label">Gameplay trailer · 3 minutes</p>
-          <h2 id="trailer-title">See the tower take shape.</h2>
-          <p>From the first tread to six craftspeople working together and Aram’s prayer, take a closer look at life on the tower.</p>
-        </div>
-        <figure class="trailer-film">
-          <div class="film-frame">
-            <video id="trailer-video" controls playsinline preload="none" poster="../assets/trailer-180-poster.jpg"
-              width="1280" height="720" aria-label="Skyward Tower three-minute gameplay trailer">
-              <source src="../assets/trailer-180.mp4" type="video/mp4">
-              <track kind="subtitles" srclang="en" label="English" src="../assets/trailer-180-en.vtt">
-              <track kind="subtitles" srclang="ko" label="한국어" src="../assets/trailer-180-ko.vtt">
-              <a href="../assets/trailer-180.mp4">Watch the Skyward Tower trailer</a>
-            </video>
-            <button class="film-play" type="button" data-trailer-play aria-label="Play the Skyward Tower trailer" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg></button>
-          </div>
-          <figcaption><span>From a single tread to a shared tower.</span><span>03:00 · English / 한국어 subtitles</span></figcaption>
         </figure>
       </div>
     </section>
@@ -164,6 +142,28 @@
           <h3>Aram</h3><p class="role">Cleric</p><p class="specialty">Gathers the crew in prayer and blesses their work.</p>
         </li>
         </ul>
+      </div>
+    </section>
+    <section id="trailer" class="trailer section" aria-labelledby="trailer-title">
+      <div class="wrap">
+        <div class="section-intro">
+          <p class="trailer-label">Gameplay trailer · 3 minutes</p>
+          <h2 id="trailer-title">See the tower take shape.</h2>
+          <p>From the first tread to six craftspeople working together and Aram’s prayer, take a closer look at life on the tower.</p>
+        </div>
+        <figure class="trailer-film">
+          <div class="film-frame">
+            <video id="trailer-video" controls playsinline preload="none" poster="../assets/trailer-180-poster.jpg"
+              width="1280" height="720" aria-label="Skyward Tower three-minute gameplay trailer">
+              <source src="../assets/trailer-180.mp4" type="video/mp4">
+              <track kind="subtitles" srclang="en" label="English" src="../assets/trailer-180-en.vtt" default>
+              <track kind="subtitles" srclang="ko" label="한국어" src="../assets/trailer-180-ko.vtt">
+              <a href="../assets/trailer-180.mp4">Watch the Skyward Tower trailer</a>
+            </video>
+            <button class="film-play" type="button" data-trailer-play aria-label="Play the Skyward Tower trailer" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg></button>
+          </div>
+          <figcaption><span>From a single tread to a shared tower.</span><span>03:00 · English / 한국어 subtitles</span></figcaption>
+        </figure>
       </div>
     </section>
   </main>

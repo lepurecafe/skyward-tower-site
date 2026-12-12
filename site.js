@@ -16,6 +16,25 @@ if (video && play) {
   video.addEventListener("play", () => { play.hidden = true; });
 }
 
+const trailer = document.querySelector("#trailer-video");
+const trailerPlay = document.querySelector("[data-trailer-play]");
+if (trailer && trailerPlay) {
+  if (trailer.canPlayType("video/mp4")) trailerPlay.hidden = false;
+  trailerPlay.addEventListener("click", () => {
+    trailerPlay.hidden = true;
+    trailer.play().catch(() => trailer.focus({ preventScroll: true }));
+  });
+  trailer.addEventListener("play", () => { trailerPlay.hidden = true; });
+}
+
+document.querySelectorAll("video").forEach((current) => {
+  current.addEventListener("play", () => {
+    document.querySelectorAll("video").forEach((other) => {
+      if (other !== current) other.pause();
+    });
+  });
+});
+
 const gallery = document.querySelector(".gallery");
 if (gallery && typeof gallery.showModal === "function") {
   const preview = gallery.querySelector("img");
